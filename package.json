@@ -1,0 +1,33 @@
+{
+  "name": "translation-studio",
+  "version": "1.1.0",
+  "description": "Privacy-friendly translation studio powered by Ollama TranslateGemma, with a built-in offline demo mode.",
+  "private": true,
+  "type": "module",
+  "main": "server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "build": "node scripts/build.js",
+    "setup": "node setup.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "translation",
+    "translator",
+    "ollama",
+    "translategemma",
+    "gemma",
+    "express",
+    "self-hosted",
+    "privacy"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "open": "^11.0.0"
+  }
+}
